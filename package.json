@@ -1,0 +1,14 @@
+{
+  "name": "my-tiktok-api-new",
+  "version": "1.0.0",
+  "description": "TikTool High Speed TikTok Live API Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "tiktok-live-api": "^1.0.1",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
